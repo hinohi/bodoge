@@ -13,6 +13,7 @@ const NAV_ITEMS: NavItem[] = [
   { path: '/connect-four', label: 'Connect Four' },
   { path: '/mancala', label: 'Mancala' },
   { path: '/lucky-numbers', label: 'Lucky Numbers' },
+  { path: '/quoridor', label: 'Quoridor' },
 ];
 
 export const Navigation: React.FC = () => {

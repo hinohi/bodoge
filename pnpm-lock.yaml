@@ -178,6 +178,9 @@ importers:
       crate-mancala:
         specifier: ./mancala/pkg
         version: link:mancala/pkg
+      crate-quoridor:
+        specifier: ./quoridor/pkg
+        version: link:quoridor/pkg
       crate-tic-tac-toe:
         specifier: ./tic-tac-toe/pkg
         version: link:tic-tac-toe/pkg

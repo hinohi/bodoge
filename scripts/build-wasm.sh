@@ -34,6 +34,7 @@ CRATES=(
     "tic-tac-toe:tic_tac_toe"
     "connect-four:connect_four"
     "mancala:mancala"
+    "quoridor:quoridor"
 )
 
 CARGO_PACKAGES=()

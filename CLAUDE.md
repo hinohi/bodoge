@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Bodoge! (ボドゲ！) is a web-based board game application that implements Tic-Tac-Toe, Connect Four, and Mancala. The architecture uses:
+Bodoge! (ボドゲ！) is a web-based board game application that implements Tic-Tac-Toe, Connect Four, Mancala, Lucky Numbers, and Quoridor. The architecture uses:
 - **Frontend**: React with TypeScript
 - **Game Logic & AI**: Rust compiled to WebAssembly
 - **Communication**: Web Workers with Comlink for non-blocking WASM execution
@@ -13,7 +13,7 @@ Bodoge! (ボドゲ！) is a web-based board game application that implements Tic
 
 ### Development Workflow
 
-1. **Build WASM packages** (release build for all three crates):
+1. **Build WASM packages** (release build for all game crates):
    ```bash
    npm run build:wasm          # release
    npm run build:wasm:dev      # debug
@@ -106,7 +106,7 @@ Each game follows this structure:
 ## Important Notes
 
 - `npm run dev` / `npm run build` rebuild the WASM packages automatically via `scripts/build-wasm.sh`; no separate step needed.
-- The project uses a Rust workspace with three member crates.
+- The project uses a Rust workspace with four member crates.
 - Web Workers prevent UI blocking during AI calculations.
 - Vite configuration (`vite.config.ts`) handles WASM files with vite-plugin-wasm.
 - Each WASM package is referenced as a local file dependency in `package.json`.

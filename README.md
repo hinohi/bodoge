@@ -71,6 +71,13 @@ transposition caching and checks for immediate wins and forced defenses
 before evaluating a position. It can prove wins, losses, and draws when the
 search reaches far enough. Timed games can vary with CPU load.
 
+### Quoridor
+
+Race a pawn to the opposite edge on a 9×9 board. On each turn, move your pawn
+or place one of your ten walls. Walls may slow a player down, but must leave
+both players a path to their goal. Each side can be set to Human or CPU; by
+default, Player 1 is Human and Player 2 is CPU.
+
 ### Release
 
 ```

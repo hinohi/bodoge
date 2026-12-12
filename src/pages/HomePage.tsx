@@ -13,29 +13,35 @@ export const HomePage: React.FC = () => {
             <p>Choose a game to start playing:</p>
           </div>
 
-          <div className="columns is-centered">
-            <div className="column is-one-quarter">
+          <div className="columns is-centered is-multiline">
+            <div className="column is-one-third-tablet is-one-fifth-desktop">
               <Link to="/tic-tac-toe" className="box has-background-primary has-text-white">
                 <h2 className="title is-4 has-text-white">Tic Tac Toe</h2>
                 <p>Classic 3x3 grid game with perfect AI</p>
               </Link>
             </div>
-            <div className="column is-one-quarter">
+            <div className="column is-one-third-tablet is-one-fifth-desktop">
               <Link to="/connect-four" className="box has-background-info has-text-white">
                 <h2 className="title is-4 has-text-white">Connect Four</h2>
                 <p>Strategic game with Monte Carlo Tree Search AI</p>
               </Link>
             </div>
-            <div className="column is-one-quarter">
+            <div className="column is-one-third-tablet is-one-fifth-desktop">
               <Link to="/mancala" className="box has-background-success has-text-white">
                 <h2 className="title is-4 has-text-white">Mancala</h2>
                 <p>Ancient strategy game with multiple AI difficulties</p>
               </Link>
             </div>
-            <div className="column is-one-quarter">
+            <div className="column is-one-third-tablet is-one-fifth-desktop">
               <Link to="/lucky-numbers" className="box has-background-link has-text-white">
                 <h2 className="title is-4 has-text-white">Lucky Numbers</h2>
                 <p>Fill your clover garden before your opponents</p>
+              </Link>
+            </div>
+            <div className="column is-one-third-tablet is-one-fifth-desktop">
+              <Link to="/quoridor" className="box has-background-warning has-text-black">
+                <h2 className="title is-4 has-text-black">Quoridor</h2>
+                <p>Race across the board and slow your opponent with walls</p>
               </Link>
             </div>
           </div>

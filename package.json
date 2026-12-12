@@ -37,6 +37,7 @@
     "comlink": "^4.4.2",
     "crate-connect-four": "./connect-four/pkg",
     "crate-mancala": "./mancala/pkg",
+    "crate-quoridor": "./quoridor/pkg",
     "crate-tic-tac-toe": "./tic-tac-toe/pkg",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

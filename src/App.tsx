@@ -12,6 +12,7 @@ const ConnectFourPage = lazy(() => import('./pages/ConnectFourPage').then((m) =>
 const MancalaPage = lazy(() => import('./pages/MancalaPage').then((m) => ({ default: m.MancalaPage })));
 
 const LuckyNumbers = lazy(() => import('./lucky-numbers/app'));
+const Quoridor = lazy(() => import('./quoridor/app'));
 
 export const App: React.FC = () => {
   return (
@@ -27,6 +28,14 @@ export const App: React.FC = () => {
             element={
               <Suspense fallback={<Loading text="Loading Lucky Numbers..." />}>
                 <LuckyNumbers />
+              </Suspense>
+            }
+          />
+          <Route
+            path="quoridor"
+            element={
+              <Suspense fallback={<Loading text="Loading Quoridor..." />}>
+                <Quoridor />
               </Suspense>
             }
           />
